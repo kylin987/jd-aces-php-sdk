@@ -86,14 +86,14 @@ class JdClient
 		$reponse = curl_exec($ch);
 		if (curl_errno($ch))
 		{
-			throw new Exception(curl_error($ch),0);
+			throw new \Exception(curl_error($ch),0);
 		}
 		else
 		{
 			$httpStatusCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 			if (200 !== $httpStatusCode)
 			{
-				throw new Exception($reponse,$httpStatusCode);
+				throw new \Exception($reponse,$httpStatusCode);
 			}
 		}
 		curl_close($ch);
@@ -126,7 +126,7 @@ class JdClient
 			$resp = $this->curl($this->serverUrl, $sysParams);
 		}
 
-		catch (Exception $e)
+		catch (\Exception $e)
 		{
             return array(
               'code' => $e->getCode(),
@@ -210,7 +210,7 @@ class JdClient
         if($timezone == 'UTC') {
             return '+0000';
         } else {
-            $timezone = new DateTimeZone($timezone);
+            $timezone = new \DateTimeZone($timezone);
             $transitions = array_slice($timezone->getTransitions(), -3, null, true);
 
             foreach (array_reverse($transitions, true) as $transition)
