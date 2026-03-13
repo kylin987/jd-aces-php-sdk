@@ -1,9 +1,29 @@
-/runtime
-/.idea
-/.vscode
-/vendor
+# Composer
+/vendor/
+composer.lock
+
+# 日志文件
 *.log
-.env
-/tests/tmp
-/tests/.phpunit.result.cache
-.DS_Storegit
+tde.log
+
+# 缓存文件
+/cache/
+*.cache
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 测试
+.phpunit.result.cache
+coverage/
+
+# 临时文件
+/tmp/
+storage/
+
+# 备份文件
+*.bak
+*.backup

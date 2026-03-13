@@ -1,5 +1,7 @@
 <?php
-class JdClient
+namespace JdSdk;
+
+use Lotus;
 {
 	public $serverUrl = "https://api.jd.com/routerjson";
 
