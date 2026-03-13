@@ -1,5 +1,5 @@
 <?php
-namespace MiniappOrderAfsQueryAfsServiceId;
+namespace JdSdk\request\domain\MiniappOrderAfsQueryAfsServiceId;
 class QueryAfsServiceIdRequest{
 
     private $params=array();

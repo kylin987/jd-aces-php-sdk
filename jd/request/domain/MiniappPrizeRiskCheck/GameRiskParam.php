@@ -1,5 +1,5 @@
 <?php
-namespace MiniappPrizeRiskCheck;
+namespace JdSdk\request\domain\MiniappPrizeRiskCheck;
 class GameRiskParam{
 
     private $params=array();

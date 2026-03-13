@@ -1,5 +1,5 @@
 <?php
-namespace MiniappIsvOnlineMiniAppRelVersion;
+namespace JdSdk\request\domain\MiniappIsvOnlineMiniAppRelVersion;
 class RequestVO{
 
     private $params=array();

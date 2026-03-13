@@ -1,5 +1,5 @@
 <?php
-namespace MiniappPrizeDrawHandle;
+namespace JdSdk\request\domain\MiniappPrizeDrawHandle;
 class GameDrawParam{
 
     private $params=array();

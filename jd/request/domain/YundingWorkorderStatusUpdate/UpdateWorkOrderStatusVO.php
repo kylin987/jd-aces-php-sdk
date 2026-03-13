@@ -1,5 +1,5 @@
 <?php
-namespace YundingWorkorderStatusUpdate;
+namespace JdSdk\request\domain\YundingWorkorderStatusUpdate;
 class UpdateWorkOrderStatusVO{
 
     private $params=array();

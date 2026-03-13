@@ -1,5 +1,5 @@
 <?php
-namespace SecurityOrderinfoLogUpload;
+namespace JdSdk\request\domain\SecurityOrderinfoLogUpload;
 class OrderInfoLog{
 
     private $params=array();

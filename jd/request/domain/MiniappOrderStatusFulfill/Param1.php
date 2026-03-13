@@ -1,5 +1,5 @@
 <?php
-namespace MiniappOrderStatusFulfill;
+namespace JdSdk\request\domain\MiniappOrderStatusFulfill;
 class Param1{
 
     private $params=array();

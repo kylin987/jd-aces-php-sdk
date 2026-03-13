@@ -1,5 +1,5 @@
 <?php
-namespace MiniappQrcodeImageCreate;
+namespace JdSdk\request\domain\MiniappQrcodeImageCreate;
 class QrcodeReq{
 
     private $params=array();

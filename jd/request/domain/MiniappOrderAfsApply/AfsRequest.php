@@ -1,5 +1,5 @@
 <?php
-namespace MiniappOrderAfsApply;
+namespace JdSdk\request\domain\MiniappOrderAfsApply;
 class AfsRequest{
 
     private $params=array();

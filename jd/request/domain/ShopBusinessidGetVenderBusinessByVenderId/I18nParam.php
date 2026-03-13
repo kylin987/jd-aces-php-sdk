@@ -1,5 +1,5 @@
 <?php
-namespace ShopBusinessidGetVenderBusinessByVenderId;
+namespace JdSdk\request\domain\ShopBusinessidGetVenderBusinessByVenderId;
 class I18nParam{
 
     private $params=array();

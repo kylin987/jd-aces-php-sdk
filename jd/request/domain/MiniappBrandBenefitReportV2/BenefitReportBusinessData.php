@@ -1,5 +1,5 @@
 <?php
-namespace MiniappBrandBenefitReportV2;
+namespace JdSdk\request\domain\MiniappBrandBenefitReportV2;
 class BenefitReportBusinessData{
 
     private $params=array();

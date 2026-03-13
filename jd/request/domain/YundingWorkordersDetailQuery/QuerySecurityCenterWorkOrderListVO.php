@@ -1,5 +1,5 @@
 <?php
-namespace YundingWorkordersDetailQuery;
+namespace JdSdk\request\domain\YundingWorkordersDetailQuery;
 class QuerySecurityCenterWorkOrderListVO{
 
     private $params=array();

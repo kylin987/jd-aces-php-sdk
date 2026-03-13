@@ -1,5 +1,5 @@
 <?php
-namespace IsvInteractiveAssignmentFinishNotify;
+namespace JdSdk\request\domain\IsvInteractiveAssignmentFinishNotify;
 class InteractiveAssignmentUploadParam{
 
     private $params=array();
