@@ -10,7 +10,7 @@
 composer require kylin987/jd-aces-php-sdk
 ```
 
-### 方式二：直接引用
+### 方式二：直接引用 
 
 ```bash
 git clone git@gitee.com:kylin987/jd-aces-php-sdk.git
