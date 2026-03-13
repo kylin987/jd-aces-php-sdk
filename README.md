@@ -7,7 +7,7 @@
 ### 方式一：Composer 安装（推荐）
 
 ```bash
-composer require kylin87/jd-aces-php-sdk
+composer require kylin987/jd-aces-php-sdk
 ```
 
 ### 方式二：直接引用
@@ -184,9 +184,10 @@ MIT License
 
 ## 🔗 相关链接
 
+- [GitHub 仓库](https://github.com/kylin987/jd-aces-php-sdk)
 - [Gitee 仓库](https://gitee.com/kylin987/jd-aces-php-sdk)
 - [京东开放平台](https://open.jd.com/)
-- [Composer 包](https://packagist.org/packages/kylin87/jd-aces-php-sdk)
+- [Composer 包](https://packagist.org/packages/kylin987/jd-aces-php-sdk)
 
 ## 🤝 贡献
 

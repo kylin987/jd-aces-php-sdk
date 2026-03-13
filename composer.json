@@ -1,9 +1,9 @@
 {
-    "name": "kylin87/jd-aces-php-sdk",
+    "name": "kylin987/jd-aces-php-sdk",
     "type": "library",
     "description": "京东 ACES 数据加密 PHP SDK",
     "keywords": ["jd", "aces", "encrypt", "sdk"],
-    "homepage": "https://gitee.com/kylin987/jd-aces-php-sdk",
+    "homepage": "https://github.com/kylin987/jd-aces-php-sdk",
     "license": "MIT",
     "version": "1.0.0",
     "require": {
