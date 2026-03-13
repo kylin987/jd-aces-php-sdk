@@ -5,7 +5,6 @@
     "keywords": ["jd", "aces", "encrypt", "sdk"],
     "homepage": "https://github.com/kylin987/jd-aces-php-sdk",
     "license": "MIT",
-    "version": "1.0.0",
     "require": {
         "php": ">=7.4",
         "monolog/monolog": "^1.24 || ^2.0 || ^3.0",
