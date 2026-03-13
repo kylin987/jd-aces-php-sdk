@@ -2,6 +2,8 @@
 namespace JdSdk;
 
 use Lotus;
+
+class JdClient
 {
 	public $serverUrl = "https://api.jd.com/routerjson";
 
